@@ -73,6 +73,8 @@ Verify all locally placed assets against `artifacts/model-assets/model_asset_inv
 .\.venv\Scripts\python.exe scripts\verify_model_assets.py
 ```
 
+On a fresh clone without the datasets, the five dataset-dependent tests are skipped with a reason, and the rest still run.
+
 ## 3. Run the browser application
 
 The dataset is not required for inference on uploaded JPEG or PNG images.
